@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "updated": "2026-12-29T15:44:38Z",
+  "playlists": [
+    {
+      "name": "tv-main",
+      "file": "playlists/tv-main.json",
+      "channels": 679,
+      "groups": 15,
+      "favorites": 14,
+      "showAdult": false,
+      "allowAdultToggle": false,
+      "vodMode": "all_except_adult",
+      "hash": "3b38fbc8ec50",
+      "updated": "2026-12-29T15:44:38Z"
+    },
+    {
+      "name": "parents",
+      "file": "playlists/parents.json",
+      "channels": 679,
+      "groups": 15,
+      "favorites": 14,
+      "showAdult": false,
+      "allowAdultToggle": false,
+      "vodMode": "allow_languages",
+      "hash": "04cbfb2c3cb8",
+      "updated": "2026-12-29T15:44:38Z"
+    }
+  ]
+}
